@@ -1,0 +1,35 @@
+# ============================================================================
+# Projet  : Serre Automatisée RTOS — application iOS (Bluetooth Low Energy)
+# Fichier : project.yml (XcodeGen)
+# Rôle    : décrit le projet Xcode ; `xcodegen generate` crée SerreRTOS.xcodeproj
+#           (fait automatiquement par GitHub Actions, voir .github/workflows).
+# ============================================================================
+name: SerreRTOS
+
+options:
+  bundleIdPrefix: fr.cesi.serre
+  createIntermediateGroups: true
+
+targets:
+  SerreRTOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: SerreRTOS
+    settings:
+      base:
+        PRODUCT_NAME: SerreRTOS
+        PRODUCT_BUNDLE_IDENTIFIER: fr.cesi.serre.rtos
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Serre RTOS"
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Serre RTOS utilise le Bluetooth pour se connecter à la serre (ESP32) et la piloter."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+    scheme: {}

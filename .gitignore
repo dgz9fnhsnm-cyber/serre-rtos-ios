@@ -1,0 +1,8 @@
+# Projet généré par XcodeGen et sorties de compilation
+SerreRTOS.xcodeproj/
+build/
+Payload/
+*.ipa
+xcodebuild.log
+.DS_Store
+desktop.ini
